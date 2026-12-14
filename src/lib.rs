@@ -9,6 +9,11 @@ pub mod error;
 pub mod types;
 pub mod verifier;
 
+mod agios_wire;
+mod agios_wire_json;
+pub mod interface;
+mod wire_impls;
+
 pub use artifacts::ArtifactManager;
 pub use dsl::InvariantDSL;
 pub use engine::ProofEngine;
